@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-primary: #38bdf8; /* electric-sky */
+  --color-brand-secondary: #020617; /* deep-navy-background */
+  --color-brand-surface: #0f172a; /* slate-900 surface */
+  --color-brand-accent: #bef264; /* lime-accent for hype */
+}
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 font-sans antialiased selection:bg-sky-500/30 shadow-none overflow-hidden;
+  }
+}
+
+.sleek-card {
+  @apply bg-slate-900/50 rounded-2xl border border-slate-800 shadow-none hover:border-slate-700 transition-all;
+}
+
+.hero-gradient {
+  @apply bg-gradient-to-tr from-slate-900 via-slate-800 to-indigo-950 border border-indigo-500/20;
+}
+
+.rail-item {
+  @apply w-6 h-6 text-slate-600 hover:text-sky-400 transition-all cursor-pointer hover:scale-110;
+}
+
+.glow-blue {
+  box-shadow: 0 0 30px -10px rgba(56, 189, 248, 0.3);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-slate-800 rounded-full;
+}
